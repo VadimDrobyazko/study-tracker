@@ -1,0 +1,56 @@
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--cl-indigo) transparent;
+}
+
+
+#root {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  position: relative;
+  min-width: 320px;
+  margin: auto;
+  background: var(--neutral-50);
+
+  color: var(--neutral-950);
+  font-family: var(--font-mont);
+
+  overflow-x: hidden;
+
+  min-height: calc(100 * var(--vh));
+  display: flex;
+
+  flex-direction: column;
+  align-items: stretch;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: var(--neutral-700);
+    border-radius: 0;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--neutral-200);
+    border-radius: 0;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  --vh: calc(100vh / 100);
+}
+
+.cont {
+  margin: 0 auto;
+  max-width: 1360px;
+  width: 94.4%;
+}
